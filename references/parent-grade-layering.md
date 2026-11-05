@@ -1,6 +1,6 @@
 ---
 title: "家长模式三档分层规格（parent-grade-layering）"
-version: 2.0
+version: 2.1
 last_updated: 2026-07-27
 source: k12-math-tutor SKILL.md §家长模式输出模板 + 约束11/12/13
 ---
