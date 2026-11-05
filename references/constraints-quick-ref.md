@@ -1,6 +1,6 @@
 ---
 title: "K12 19 条硬约束速查卡"
-version: 2.0
+version: 2.1
 last_updated: 2026-07-21
 usage: "在辅导过程中碰到红线/反例/正例疑惑 → 速查本文件 → 不需要再回看 SKILL.md"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "methodology zixian"
-version: 2.0
+version: 2.1
 last_updated: 2026-07-21
 usage: "按需查阅，不自动展开"
 ---

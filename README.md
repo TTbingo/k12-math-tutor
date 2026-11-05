@@ -10,7 +10,7 @@
 
 <div align="center">
 
-[![Version](https://img.shields.io/badge/version-2.0-2563eb?style=flat-square)](SKILL.md)
+[![Version](https://img.shields.io/badge/version-2.1-2563eb?style=flat-square)](SKILL.md)
 [![License](https://img.shields.io/badge/license-MIT-22c55e?style=flat-square)](LICENSE)
 [![Tests](https://img.shields.io/badge/tests-67%20passing-16a34a?style=flat-square)](scripts/tests/)
 [![Coverage](https://img.shields.io/badge/coverage-K12%20小初高-f97316?style=flat-square)](references/grade-quick-ref.md)

@@ -1,6 +1,6 @@
 ---
 title: "K12 双发与文件交付工作流"
-version: 2.0
+version: 2.1
 last_updated: 2026-07-22
 usage: "当需要在移动端/微信双发 HTML 或交付可视化图表时 → 查本文件（从 SKILL.md 抽出，保留核心原则在 SKILL.md）"
 ---
