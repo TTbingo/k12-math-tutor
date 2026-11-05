@@ -11,7 +11,7 @@ description: |
   Output: 家长辅导指南(六合一) / 概念微课 / 情绪应对话术，详见正文 §0 输出格式速查。
 version: 2.0
 author: "基于胡小群老师、昍爸、子贤老师、塞利格曼的公开方法论"
-allowed-tools: Read,Write,WebSearch,WebFetch
+allowed-tools: Read,Write,WebSearch,WebFetch,present_files,deliver_attachments
 homepage: "https://github.com/TTbingo/k12-math-tutor"
 license: "MIT"
 tags: ["K12", "数学", "辅导", "家长指南", "苏格拉底追问", "积极心理学", "算理", "小初高一体化", "情绪管理", "错题本"]
@@ -475,10 +475,15 @@ tags: ["K12", "数学", "辅导", "家长指南", "苏格拉底追问", "积极�
         - 脚本路径 file not found → 先 `ls <skill目录>/scripts/` 确认真实位置；确认后仍无 → 走手工代回
         - 脚本返回 valid=false → 🔴 禁止发出该答案，回解题步骤重算，不许"再想想"就放行
         - 无 Python 环境 / 脚本执行报错 → 用自身计算能力等价代回，输出里写明"代回验证：…"
-        - 全部兜底都失败 → 🔴 在回复中标注"答案未经验证"并给出验算思路，交用户复核
+        - 全部兜底都失败 → 🔴 不给出确定答案：只输出"答案待验证 + 验算思路"，请用户复核；不得以"未验证"为由直接抛出确定数值答案
   □ 🔴 ⑨ HTML 已生成（全端强制）+ 附件已真发（仅移动端/微信）
       → HTML 文件是否已生成？**任意端强制：未生成 → 🔴 阻塞，禁止只输出文字**；非移动端用 present_files 展示或给文件路径？
       → 仅移动端/微信：同一轮是否调了 deliver_attachments？缺 → 强制补执行
+      **工具不可用时的保底（if-then，三选一即算合规，不阻塞）**：
+        - `present_files` 不在当前环境 → 用 Write 落盘到工作空间目录，正文给出**绝对路径**
+        - `deliver_attachments` 不存在（非微信端属正常）→ 跳过附件，正文给 HTML 文件路径
+        - 完全无法落盘（只读环境）→ 在正文输出完整 Markdown 六合一，并注明"HTML 因环境限制未生成"
+      ⚠️ 只有"既没生成 HTML、也没给路径、也没给完整 Markdown"才算缺项
   □ ⑩ 可视化图表已文件交付       → 本轮是否生成了 SVG/图表？若是 → 是否已存为 HTML 文件 + deliver_attachments + preview_url？（只调 show_widget → 缺此项需补，非强制阻塞）
   □ ⑪ HTML 原题完整呈现           → 本轮是否输出了 HTML？若是 → 原题区是否存在？纯文字题一字不漏？含图题是否贴了原图？原题区与解答区是否视觉区分？（违反 → 🔴 强制阻塞：不给用户缺少原题的 HTML）
 
