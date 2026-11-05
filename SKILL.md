@@ -62,7 +62,7 @@ tags: ["K12", "数学", "辅导", "家长指南", "苏格拉底追问", "积极�
 |---------|---------|------------|
 | 孩子答错 | 是否跳过算理？是否给变式检验"真懂"？ | G_new：算理/变式 |
 | 家长嫌啰嗦 | 六项是否全堆？是否挤牙膏？ | G_new：输出结构 |
-| 输出被截断 | 字数超 2000？精简版/完整版是否双发？ | **G30**（完整版三段式拆分） |
+| 输出被截断 | 精简版是否超本学段上限（小学2000 / 初中1200 / 高中600）？完整版 HTML 是否已生成？ | **G30**（完整版三段式拆分） |
 | 工具校验完未真发 | 多段内容用工具校验后停手？文字回复里 grep 不到所有段？ | **G31**（多段必文字渲染） |
 | 自检过但用户收不到 | 文字回复标签齐全但用户截图反馈某段消失？ | **G32**（双层校验：渲染+用户确认） |
 | LaTeX 没渲染 | 全文搜 `\` → 改 Unicode | G_new：符号规范（见 latex-guide.md） |
@@ -383,7 +383,7 @@ tags: ["K12", "数学", "辅导", "家长指南", "苏格拉底追问", "积极�
 | `olympiad-cases.md` | 奥数经典题库 |
 | **`case-studies.md`** | **5 维精选案例（算理/应用题/几何/情绪/跨阶段），统一「3+5+10+3」格式** |
 | `anti-patterns.md` | 9 个已退休案例 + 反例示范（砍案例后迁移） |
-| `gotchas.md` | 41 个失败模式 G1-G41（G8/G9已淘汰）+ 5 个反例 A1-A5（**飞轮追加**） |
+| `gotchas.md` | 42 个失败模式 G1-G42（G8/G9已淘汰，40 条有效）+ 5 个反例 A1-A5（**飞轮追加**） |
 | `tutor-log.md` | 辅导记录模板(P3 回顾用) |
 
 ### Evals 与 Scripts
@@ -392,6 +392,8 @@ tags: ["K12", "数学", "辅导", "家长指南", "苏格拉底追问", "积极�
 | `evals/eval-set.md` | **20 题活体测试集**(4 维打分 x 0-3，月度跑一次量化改造效果) |
 | `references/skill-health.md` | **月度评估记录**(每次跑 eval 后填分数，对比版本变化) |
 | `scripts/check-latex.py` | **LaTeX 残留扫描**(防 G10 复发，扫所有 .md 检测未渲染的反斜杠命令) |
+| `scripts/verify-answer.py` | **答案可逆验证**（自检清单⑧ 的 P0 阻塞项依赖）：不等式等价变形 + 方程代回，safe AST 求值；exit 0=valid / 1=invalid |
+| `scripts/validate-structure.py` | **结构校验**（本 SKILL.md 与 references 的引用完整性、章节齐备性，发布前自检） |
 | `scripts/extract-equation.py` | **算理考点识别**（文本模式：输入题目文本 → 自动匹配考点+方法论+年级；图片 OCR 未实现） |
 | `scripts/diff-case.py` | **方法论偏离对比**（两次同类型题辅导输出对比，标出偏离维度） |
 | `references/arithmetic-patterns.json` | **算理考点匹配表**（extract-equation 数据源，E6 从硬编码抽出，加载时校验字段完整性） |
@@ -401,7 +403,8 @@ tags: ["K12", "数学", "辅导", "家长指南", "苏格拉底追问", "积极�
 | `scripts/_compat.py` | **共享兼容层**（统一 Windows 编码样板 setup_console()，X1 抽自 4 脚本头部复制段） |
 | `scripts/tests/` | **pytest 回归套件**（67 用例：已修问题通过态回归 + 集成冒烟 + B4 校验加固 3 项；发布前 `pytest scripts/tests -q` 须全绿） |
 
-> **Scripts 使用**：`python scripts/check-latex.py --dir .` / `python scripts/extract-equation.py --text "题目"` / `python scripts/diff-case.py file1 file2`
+> **Scripts 使用**：`python scripts/check-latex.py --dir .` / `python scripts/extract-equation.py --text "题目"` / `python scripts/diff-case.py file1 file2` / `python scripts/verify-answer.py --equation "x-3=5" --answer "x=8"`
+> **路径说明**：以上均为**相对本 skill 目录**的写法。从其他工作目录调用时，必须换成绝对路径 `python <skill目录>/scripts/xxx.py`，否则会报 file not found（2026-11-05 实测：子会话因相对路径误判"脚本不可用"而跳过答案验证）。
 > **回归测试**：发布前须 `pytest scripts/tests -q` 全绿。WorkBuddy 环境用 venv：`/c/Users/tangp/.workbuddy/binaries/python/envs/default/Scripts/python -m pytest scripts/tests -q`；其他环境用 `python -m pytest scripts/tests -q`。
 
 > **方法论文件使用提示**：所有 methodology-*.md 头部都有「🚀 快速调用矩阵」表，辅导中按场景查表直接跳到对应章节。
@@ -461,9 +464,18 @@ tags: ["K12", "数学", "辅导", "家长指南", "苏格拉底追问", "积极�
   □ ⑤ 知识脉络（学生模式三站式 / 家长模式按学段：小学三站式·初中段+衔接一句·高中高考节点一句）→ 有/无
   □ ⑥ 延伸练习（2-3道 + L1/L2/L3标注）→ 有/无
   □ ⑦ 夸夸话术（≥3处，对应特定引导步）→ 有/无
-  □ ⑧ **答案可逆验证通过**     → 是否已用 `python scripts/verify-answer.py` 跑通答案？
+  □ ⑧ **答案可逆验证通过**     → 是否已跑通答案验证？
+      **调用方式**（脚本在本 skill 目录下，不在当前工作目录，必须用绝对路径）：
+        `python <skill目录>/scripts/verify-answer.py --equation "x-3=5" --answer "x=8"`
+        `python <skill目录>/scripts/verify-answer.py --check "a>b" --option "b-a>0"`
       （a>b 类题 → 验证"a>b ⟺ b-a<0"等价变形；移项题 → 验证代回原等式成立）
+      **适用范围**：答案最终形态可写成等式或不等式的题（方程/不等式/移项/比例/应用题的数值解）
       **未通过 → 🔴 强制阻塞：禁止发出错误答案**——这是 2026-07-03 第 4 题 (D) 错答根因
+      **if-then 兜底（脚本不可用时不得跳过验证）**：
+        - 脚本路径 file not found → 先 `ls <skill目录>/scripts/` 确认真实位置；确认后仍无 → 走手工代回
+        - 脚本返回 valid=false → 🔴 禁止发出该答案，回解题步骤重算，不许"再想想"就放行
+        - 无 Python 环境 / 脚本执行报错 → 用自身计算能力等价代回，输出里写明"代回验证：…"
+        - 全部兜底都失败 → 🔴 在回复中标注"答案未经验证"并给出验算思路，交用户复核
   □ 🔴 ⑨ HTML 已生成（全端强制）+ 附件已真发（仅移动端/微信）
       → HTML 文件是否已生成？**任意端强制：未生成 → 🔴 阻塞，禁止只输出文字**；非移动端用 present_files 展示或给文件路径？
       → 仅移动端/微信：同一轮是否调了 deliver_attachments？缺 → 强制补执行
