@@ -1,0 +1,4 @@
+# 图谱快照与映射按字节/逐行比对（query-atlas.py --check 依赖 graph_version 完全一致）
+# 缺这两行时，core.autocrlf=true 的机器会把快照检出成 CRLF，版本哈希对不上。
+references/atlas-graph.snapshot.json text eol=lf
+references/atlas-map.json text eol=lf

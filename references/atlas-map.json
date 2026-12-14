@@ -1,0 +1,1379 @@
+{
+ "schema": 1,
+ "atlas_graph_version": "fae703c1bf2d87ad",
+ "generated_by": "scripts/atlas-map-draft.py",
+ "note": "`nodes` 为已确认篇目；`candidate` 为待人工确认的候选，不进 nodes 以免误导；`reviewed:true` 的条目重跑时原样保留。",
+ "skills": [
+  {
+   "id": "CP-E-01",
+   "name": "应用题解题",
+   "stage": "E",
+   "grade": "1-6",
+   "domain": "CP",
+   "coverage": "none",
+   "nodes": [],
+   "candidate": [
+    "p:m1-08-02-equation-word-problem"
+   ],
+   "reviewed": false,
+   "confidence": 0.6,
+   "segments": [
+    "应用题解题"
+   ],
+   "note": "待人工确认：标题命中 0/1 个片段（候选仅作起点）"
+  },
+  {
+   "id": "CP-E-02",
+   "name": "生活场景数学化",
+   "stage": "E",
+   "grade": "1-4",
+   "domain": "CP",
+   "coverage": "none",
+   "nodes": [],
+   "reviewed": false,
+   "confidence": 0.0,
+   "segments": [
+    "生活场景数学化"
+   ],
+   "note": "图谱无对应篇目（新增内容的机会）"
+  },
+  {
+   "id": "CP-E-03",
+   "name": "数学规律探索",
+   "stage": "E",
+   "grade": "3-6",
+   "domain": "CP",
+   "coverage": "none",
+   "nodes": [],
+   "reviewed": false,
+   "confidence": 0.0,
+   "segments": [
+    "数学规律探索"
+   ],
+   "note": "图谱无对应篇目（新增内容的机会）"
+  },
+  {
+   "id": "CP-J-01",
+   "name": "数学建模初步",
+   "stage": "J",
+   "grade": "7-9",
+   "domain": "CP",
+   "coverage": "none",
+   "nodes": [],
+   "reviewed": false,
+   "confidence": 0.0,
+   "segments": [
+    "数学建模"
+   ],
+   "note": "图谱无对应篇目（新增内容的机会）"
+  },
+  {
+   "id": "CP-J-02",
+   "name": "综合应用题",
+   "stage": "J",
+   "grade": "8-9",
+   "domain": "CP",
+   "coverage": "none",
+   "nodes": [],
+   "candidate": [
+    "j:m1-02-07-equation-word-problems"
+   ],
+   "reviewed": false,
+   "confidence": 0.6,
+   "segments": [
+    "综合应用题"
+   ],
+   "note": "待人工确认：标题命中 0/1 个片段（候选仅作起点）"
+  },
+  {
+   "id": "CP-S-01",
+   "name": "数学建模",
+   "stage": "S",
+   "grade": "11-12",
+   "domain": "CP",
+   "coverage": "none",
+   "nodes": [],
+   "reviewed": false,
+   "confidence": 0.0,
+   "segments": [
+    "数学建模"
+   ],
+   "note": "图谱无对应篇目（新增内容的机会）"
+  },
+  {
+   "id": "CP-S-02",
+   "name": "专题深化与综合",
+   "stage": "S",
+   "grade": "12",
+   "domain": "CP",
+   "coverage": "none",
+   "nodes": [],
+   "reviewed": false,
+   "confidence": 0.0,
+   "segments": [
+    "专题深化"
+   ],
+   "note": "图谱无对应篇目（新增内容的机会）"
+  },
+  {
+   "id": "GS-E-01",
+   "name": "平面图形认识",
+   "stage": "E",
+   "grade": "1-3",
+   "domain": "GS",
+   "coverage": "full",
+   "nodes": [
+    "p:m2-01-01-plane-shapes"
+   ],
+   "reviewed": false,
+   "confidence": 1.0,
+   "segments": [
+    "平面图形"
+   ]
+  },
+  {
+   "id": "GS-E-02",
+   "name": "长度与测量",
+   "stage": "E",
+   "grade": "2-4",
+   "domain": "GS",
+   "coverage": "none",
+   "nodes": [],
+   "candidate": [
+    "p:m2-01-02-length-units"
+   ],
+   "reviewed": false,
+   "confidence": 0.5,
+   "segments": [
+    "长度",
+    "测量"
+   ],
+   "note": "待人工确认：标题命中 1/2 个片段（候选仅作起点）"
+  },
+  {
+   "id": "GS-E-03",
+   "name": "周长与面积概念",
+   "stage": "E",
+   "grade": "3-4",
+   "domain": "GS",
+   "coverage": "full",
+   "nodes": [
+    "p:m2-01-11-circle-circumference-and-area"
+   ],
+   "reviewed": false,
+   "confidence": 0.833,
+   "segments": [
+    "周长",
+    "面积"
+   ]
+  },
+  {
+   "id": "GS-E-04",
+   "name": "多边形面积计算",
+   "stage": "E",
+   "grade": "5",
+   "domain": "GS",
+   "coverage": "none",
+   "nodes": [],
+   "candidate": [
+    "p:m2-01-05-area-and-rect-area"
+   ],
+   "reviewed": false,
+   "confidence": 0.4,
+   "segments": [
+    "多边形面积"
+   ],
+   "note": "待人工确认：标题命中 0/1 个片段（候选仅作起点）"
+  },
+  {
+   "id": "GS-E-05",
+   "name": "圆的认识与计算",
+   "stage": "E",
+   "grade": "6",
+   "domain": "GS",
+   "coverage": "full",
+   "nodes": [
+    "p:m2-01-03b-compass-straightedge",
+    "p:m2-01-10-circle-features-and-sector",
+    "p:m2-01-11-circle-circumference-and-area"
+   ],
+   "reviewed": false,
+   "confidence": 1.0,
+   "segments": [
+    "圆"
+   ]
+  },
+  {
+   "id": "GS-E-06",
+   "name": "立体图形初步",
+   "stage": "E",
+   "grade": "5-6",
+   "domain": "GS",
+   "coverage": "full",
+   "nodes": [
+    "p:m2-02-01-solid-shapes-intro"
+   ],
+   "reviewed": false,
+   "confidence": 1.0,
+   "segments": [
+    "立体图形"
+   ]
+  },
+  {
+   "id": "GS-J-01",
+   "name": "线与角的基础",
+   "stage": "J",
+   "grade": "7",
+   "domain": "GS",
+   "coverage": "full",
+   "nodes": [
+    "j:m2-01-02-angles",
+    "j:m2-02-01-triangle-basics",
+    "j:m2-02-02-congruent-triangles"
+   ],
+   "reviewed": false,
+   "confidence": 1.0,
+   "segments": [
+    "角"
+   ]
+  },
+  {
+   "id": "GS-J-02",
+   "name": "命题与证明入门",
+   "stage": "J",
+   "grade": "7",
+   "domain": "GS",
+   "coverage": "full",
+   "nodes": [
+    "j:m2-01-04-propositions-proof"
+   ],
+   "reviewed": false,
+   "confidence": 1.0,
+   "segments": [
+    "命题",
+    "证明"
+   ]
+  },
+  {
+   "id": "GS-J-03",
+   "name": "三角形性质",
+   "stage": "J",
+   "grade": "8",
+   "domain": "GS",
+   "coverage": "full",
+   "nodes": [
+    "j:m2-02-01-triangle-basics",
+    "j:m2-02-05-pythagoras",
+    "j:m2-02-06-triangle-midline"
+   ],
+   "reviewed": false,
+   "confidence": 1.0,
+   "segments": [
+    "三角形"
+   ]
+  },
+  {
+   "id": "GS-J-04",
+   "name": "全等三角形",
+   "stage": "J",
+   "grade": "8",
+   "domain": "GS",
+   "coverage": "full",
+   "nodes": [
+    "j:m2-02-02-congruent-triangles",
+    "j:m2-02-03-congruent-models"
+   ],
+   "reviewed": false,
+   "confidence": 0.667,
+   "segments": [
+    "全等三角形"
+   ]
+  },
+  {
+   "id": "GS-J-05",
+   "name": "相似三角形",
+   "stage": "J",
+   "grade": "9",
+   "domain": "GS",
+   "coverage": "full",
+   "nodes": [
+    "j:m2-05-02-similar-triangles",
+    "j:m2-05-03-similar-models"
+   ],
+   "reviewed": false,
+   "confidence": 0.667,
+   "segments": [
+    "相似三角形"
+   ]
+  },
+  {
+   "id": "GS-J-06",
+   "name": "锐角三角函数",
+   "stage": "J",
+   "grade": "9",
+   "domain": "GS",
+   "coverage": "full",
+   "nodes": [
+    "j:m2-07-01-trig-ratios"
+   ],
+   "reviewed": false,
+   "confidence": 1.0,
+   "segments": [
+    "锐角三角函数"
+   ]
+  },
+  {
+   "id": "GS-J-07",
+   "name": "四边形体系",
+   "stage": "J",
+   "grade": "8",
+   "domain": "GS",
+   "coverage": "full",
+   "nodes": [
+    "j:m2-03-02-parallelogram",
+    "j:m2-03-04-trapezoid"
+   ],
+   "reviewed": false,
+   "confidence": 1.0,
+   "segments": [
+    "四边形"
+   ]
+  },
+  {
+   "id": "GS-J-08",
+   "name": "圆的几何",
+   "stage": "J",
+   "grade": "9",
+   "domain": "GS",
+   "coverage": "none",
+   "nodes": [],
+   "reviewed": false,
+   "confidence": 0.0,
+   "segments": [
+    "圆几何"
+   ],
+   "note": "图谱无对应篇目（新增内容的机会）"
+  },
+  {
+   "id": "GS-J-09",
+   "name": "图形的变换",
+   "stage": "J",
+   "grade": "7-8",
+   "domain": "GS",
+   "coverage": "none",
+   "nodes": [],
+   "reviewed": false,
+   "confidence": 0.0,
+   "segments": [
+    "图形变换"
+   ],
+   "note": "图谱无对应篇目（新增内容的机会）"
+  },
+  {
+   "id": "GS-J-10",
+   "name": "投影与视图",
+   "stage": "J",
+   "grade": "9",
+   "domain": "GS",
+   "coverage": "full",
+   "nodes": [
+    "j:m2-05-05-projection-views"
+   ],
+   "reviewed": false,
+   "confidence": 0.833,
+   "segments": [
+    "投影",
+    "视图"
+   ]
+  },
+  {
+   "id": "GS-S-01",
+   "name": "立体几何初步",
+   "stage": "S",
+   "grade": "10",
+   "domain": "GS",
+   "coverage": "full",
+   "nodes": [
+    "s:hs-34"
+   ],
+   "reviewed": false,
+   "confidence": 1.0,
+   "segments": [
+    "立体几何"
+   ]
+  },
+  {
+   "id": "GS-S-02",
+   "name": "空间向量与立体几何",
+   "stage": "S",
+   "grade": "11",
+   "domain": "GS",
+   "coverage": "full",
+   "nodes": [
+    "s:hs-34"
+   ],
+   "reviewed": false,
+   "confidence": 0.833,
+   "segments": [
+    "空间向量",
+    "立体几何"
+   ]
+  },
+  {
+   "id": "GS-S-03",
+   "name": "直线与圆的方程",
+   "stage": "S",
+   "grade": "11",
+   "domain": "GS",
+   "coverage": "none",
+   "nodes": [],
+   "candidate": [
+    "s:hs-35"
+   ],
+   "reviewed": false,
+   "confidence": 0.4,
+   "segments": [
+    "直线",
+    "圆方程"
+   ],
+   "note": "待人工确认：标题命中 1/2 个片段（候选仅作起点）"
+  },
+  {
+   "id": "GS-S-04",
+   "name": "圆锥曲线",
+   "stage": "S",
+   "grade": "11",
+   "domain": "GS",
+   "coverage": "full",
+   "nodes": [
+    "s:hs-40"
+   ],
+   "reviewed": false,
+   "confidence": 0.667,
+   "segments": [
+    "圆锥曲线"
+   ]
+  },
+  {
+   "id": "LP-X-01",
+   "name": "算理优先教学法",
+   "stage": "X",
+   "grade": "1-12",
+   "domain": "LP",
+   "coverage": "none",
+   "nodes": [],
+   "kind": "psych",
+   "note": "跨学科技能，不绑定具体篇目",
+   "reviewed": true
+  },
+  {
+   "id": "LP-X-02",
+   "name": "苏格拉底追问法",
+   "stage": "X",
+   "grade": "1-12",
+   "domain": "LP",
+   "coverage": "none",
+   "nodes": [],
+   "kind": "psych",
+   "note": "跨学科技能，不绑定具体篇目",
+   "reviewed": true
+  },
+  {
+   "id": "LP-X-03",
+   "name": "六大思维工具应用",
+   "stage": "X",
+   "grade": "1-12",
+   "domain": "LP",
+   "coverage": "none",
+   "nodes": [],
+   "kind": "psych",
+   "note": "跨学科技能，不绑定具体篇目",
+   "reviewed": true
+  },
+  {
+   "id": "LP-X-04",
+   "name": "情绪翻译机",
+   "stage": "X",
+   "grade": "1-12",
+   "domain": "LP",
+   "coverage": "none",
+   "nodes": [],
+   "kind": "psych",
+   "note": "跨学科技能，不绑定具体篇目",
+   "reviewed": true
+  },
+  {
+   "id": "LP-X-05",
+   "name": "3P解释风格诊断",
+   "stage": "X",
+   "grade": "1-12",
+   "domain": "LP",
+   "coverage": "none",
+   "nodes": [],
+   "kind": "psych",
+   "note": "跨学科技能，不绑定具体篇目",
+   "reviewed": true
+  },
+  {
+   "id": "LP-X-06",
+   "name": "ABCDE认知重构",
+   "stage": "X",
+   "grade": "1-12",
+   "domain": "LP",
+   "coverage": "none",
+   "nodes": [],
+   "kind": "psych",
+   "note": "跨学科技能，不绑定具体篇目",
+   "reviewed": true
+  },
+  {
+   "id": "LP-X-07",
+   "name": "错题本诊断法",
+   "stage": "X",
+   "grade": "1-12",
+   "domain": "LP",
+   "coverage": "none",
+   "nodes": [],
+   "kind": "psych",
+   "note": "跨学科技能，不绑定具体篇目",
+   "reviewed": true
+  },
+  {
+   "id": "LP-X-08",
+   "name": "内驱力激发策略",
+   "stage": "X",
+   "grade": "1-6",
+   "domain": "LP",
+   "coverage": "none",
+   "nodes": [],
+   "kind": "psych",
+   "note": "跨学科技能，不绑定具体篇目",
+   "reviewed": true
+  },
+  {
+   "id": "LP-X-09",
+   "name": "跨学段衔接辅导",
+   "stage": "X",
+   "grade": "1-12",
+   "domain": "LP",
+   "coverage": "none",
+   "nodes": [],
+   "kind": "psych",
+   "note": "跨学科技能，不绑定具体篇目",
+   "reviewed": true
+  },
+  {
+   "id": "LP-X-10",
+   "name": "四层检验法",
+   "stage": "X",
+   "grade": "1-12",
+   "domain": "LP",
+   "coverage": "none",
+   "nodes": [],
+   "kind": "psych",
+   "note": "跨学科技能，不绑定具体篇目",
+   "reviewed": true
+  },
+  {
+   "id": "MT-X-01",
+   "name": "符号化思想",
+   "stage": "X",
+   "grade": "1-12",
+   "domain": "MT",
+   "coverage": "none",
+   "nodes": [],
+   "kind": "method",
+   "note": "跨学科技能，不绑定具体篇目",
+   "reviewed": true
+  },
+  {
+   "id": "MT-X-02",
+   "name": "分类讨论",
+   "stage": "X",
+   "grade": "1-12",
+   "domain": "MT",
+   "coverage": "none",
+   "nodes": [],
+   "kind": "method",
+   "note": "跨学科技能，不绑定具体篇目",
+   "reviewed": true
+  },
+  {
+   "id": "MT-X-03",
+   "name": "数形结合",
+   "stage": "X",
+   "grade": "1-12",
+   "domain": "MT",
+   "coverage": "none",
+   "nodes": [],
+   "kind": "method",
+   "note": "跨学科技能，不绑定具体篇目",
+   "reviewed": true
+  },
+  {
+   "id": "MT-X-04",
+   "name": "对应思想",
+   "stage": "X",
+   "grade": "1-12",
+   "domain": "MT",
+   "coverage": "none",
+   "nodes": [],
+   "kind": "method",
+   "note": "跨学科技能，不绑定具体篇目",
+   "reviewed": true
+  },
+  {
+   "id": "MT-X-05",
+   "name": "转化与化归",
+   "stage": "X",
+   "grade": "1-12",
+   "domain": "MT",
+   "coverage": "none",
+   "nodes": [],
+   "kind": "method",
+   "note": "跨学科技能，不绑定具体篇目",
+   "reviewed": true
+  },
+  {
+   "id": "MT-X-06",
+   "name": "类比迁移",
+   "stage": "X",
+   "grade": "1-12",
+   "domain": "MT",
+   "coverage": "none",
+   "nodes": [],
+   "kind": "method",
+   "note": "跨学科技能，不绑定具体篇目",
+   "reviewed": true
+  },
+  {
+   "id": "MT-X-07",
+   "name": "模型思想",
+   "stage": "X",
+   "grade": "1-12",
+   "domain": "MT",
+   "coverage": "none",
+   "nodes": [],
+   "kind": "method",
+   "note": "跨学科技能，不绑定具体篇目",
+   "reviewed": true
+  },
+  {
+   "id": "MT-X-08",
+   "name": "归纳推理",
+   "stage": "X",
+   "grade": "1-12",
+   "domain": "MT",
+   "coverage": "none",
+   "nodes": [],
+   "kind": "method",
+   "note": "跨学科技能，不绑定具体篇目",
+   "reviewed": true
+  },
+  {
+   "id": "MT-X-09",
+   "name": "演绎推理",
+   "stage": "X",
+   "grade": "1-12",
+   "domain": "MT",
+   "coverage": "none",
+   "nodes": [],
+   "kind": "method",
+   "note": "跨学科技能，不绑定具体篇目",
+   "reviewed": true
+  },
+  {
+   "id": "MT-X-10",
+   "name": "极限逼近",
+   "stage": "X",
+   "grade": "3-12",
+   "domain": "MT",
+   "coverage": "none",
+   "nodes": [],
+   "kind": "method",
+   "note": "跨学科技能，不绑定具体篇目",
+   "reviewed": true
+  },
+  {
+   "id": "MT-X-11",
+   "name": "有序系统思维",
+   "stage": "X",
+   "grade": "1-12",
+   "domain": "MT",
+   "coverage": "none",
+   "nodes": [],
+   "kind": "method",
+   "note": "跨学科技能，不绑定具体篇目",
+   "reviewed": true
+  },
+  {
+   "id": "MT-X-12",
+   "name": "随机不确定思维",
+   "stage": "X",
+   "grade": "1-12",
+   "domain": "MT",
+   "coverage": "none",
+   "nodes": [],
+   "kind": "method",
+   "note": "跨学科技能，不绑定具体篇目",
+   "reviewed": true
+  },
+  {
+   "id": "NA-E-01",
+   "name": "整数认识与加减运算",
+   "stage": "E",
+   "grade": "1-2",
+   "domain": "NA",
+   "coverage": "none",
+   "nodes": [],
+   "candidate": [
+    "p:m1-03-01-hundred-thousand"
+   ],
+   "reviewed": false,
+   "confidence": 0.5,
+   "segments": [
+    "整数",
+    "加减"
+   ],
+   "note": "待人工确认：标题命中 1/2 个片段（候选仅作起点）"
+  },
+  {
+   "id": "NA-E-02",
+   "name": "乘除法概念与运算",
+   "stage": "E",
+   "grade": "2-3",
+   "domain": "NA",
+   "coverage": "none",
+   "nodes": [],
+   "candidate": [
+    "p:m1-06-11-mixed-operation-order"
+   ],
+   "reviewed": false,
+   "confidence": 0.4,
+   "segments": [
+    "乘除法",
+    "运算"
+   ],
+   "note": "待人工确认：标题命中 1/2 个片段（候选仅作起点）"
+  },
+  {
+   "id": "NA-E-03",
+   "name": "多位数乘除法",
+   "stage": "E",
+   "grade": "3-4",
+   "domain": "NA",
+   "coverage": "none",
+   "nodes": [],
+   "candidate": [
+    "p:m1-06-10-multiplication-multi-digit"
+   ],
+   "reviewed": false,
+   "confidence": 0.611,
+   "segments": [
+    "多位数乘除法"
+   ],
+   "note": "待人工确认：标题命中 0/1 个片段（候选仅作起点）"
+  },
+  {
+   "id": "NA-E-04",
+   "name": "分数初步认识",
+   "stage": "E",
+   "grade": "3",
+   "domain": "NA",
+   "coverage": "full",
+   "nodes": [
+    "p:m1-01-06-fraction-intro-and-division",
+    "p:m1-01-09-fraction-meaning-and-property",
+    "p:m1-01-10-percentage-meaning"
+   ],
+   "reviewed": false,
+   "confidence": 1.0,
+   "segments": [
+    "分数"
+   ]
+  },
+  {
+   "id": "NA-E-05",
+   "name": "小数认识与运算",
+   "stage": "E",
+   "grade": "4",
+   "domain": "NA",
+   "coverage": "none",
+   "nodes": [],
+   "candidate": [
+    "p:m1-01-07-decimal-intro-and-meaning"
+   ],
+   "reviewed": false,
+   "confidence": 0.5,
+   "segments": [
+    "小数",
+    "运算"
+   ],
+   "note": "待人工确认：标题命中 1/2 个片段（候选仅作起点）"
+  },
+  {
+   "id": "NA-E-06",
+   "name": "运算律与简便计算",
+   "stage": "E",
+   "grade": "4-5",
+   "domain": "NA",
+   "coverage": "none",
+   "nodes": [],
+   "candidate": [
+    "p:m1-06-14-operation-laws"
+   ],
+   "reviewed": false,
+   "confidence": 0.533,
+   "segments": [
+    "运算律",
+    "简便"
+   ],
+   "note": "待人工确认：标题命中 1/2 个片段（候选仅作起点）"
+  },
+  {
+   "id": "NA-E-07",
+   "name": "分数四则运算",
+   "stage": "E",
+   "grade": "5-6",
+   "domain": "NA",
+   "coverage": "none",
+   "nodes": [],
+   "reviewed": false,
+   "confidence": 0.0,
+   "segments": [
+    "分数四则"
+   ],
+   "note": "图谱无对应篇目（新增内容的机会）"
+  },
+  {
+   "id": "NA-E-08",
+   "name": "方程初步认识",
+   "stage": "E",
+   "grade": "5-6",
+   "domain": "NA",
+   "coverage": "full",
+   "nodes": [
+    "p:m1-08-02-equation-word-problem",
+    "p:m1-08-01-letters-and-equation"
+   ],
+   "reviewed": false,
+   "confidence": 1.0,
+   "segments": [
+    "方程"
+   ]
+  },
+  {
+   "id": "NA-E-09",
+   "name": "比例与百分数",
+   "stage": "E",
+   "grade": "6",
+   "domain": "NA",
+   "coverage": "none",
+   "nodes": [],
+   "candidate": [
+    "p:m1-01-10-percentage-meaning"
+   ],
+   "reviewed": false,
+   "confidence": 0.6,
+   "segments": [
+    "比例",
+    "百分数"
+   ],
+   "note": "待人工确认：标题命中 1/2 个片段（候选仅作起点）"
+  },
+  {
+   "id": "NA-J-01",
+   "name": "有理数及其运算",
+   "stage": "J",
+   "grade": "7",
+   "domain": "NA",
+   "coverage": "full",
+   "nodes": [
+    "j:m1-00-07-rational-power-scientific"
+   ],
+   "reviewed": false,
+   "confidence": 0.8,
+   "segments": [
+    "有理数",
+    "运算"
+   ]
+  },
+  {
+   "id": "NA-J-02",
+   "name": "实数",
+   "stage": "J",
+   "grade": "7",
+   "domain": "NA",
+   "coverage": "full",
+   "nodes": [
+    "j:m1-01-01-real-numbers"
+   ],
+   "reviewed": false,
+   "confidence": 1.0,
+   "segments": [
+    "实数"
+   ]
+  },
+  {
+   "id": "NA-J-03",
+   "name": "整式及其运算",
+   "stage": "J",
+   "grade": "7-8",
+   "domain": "NA",
+   "coverage": "full",
+   "nodes": [
+    "j:m1-01-02-integral-expressions"
+   ],
+   "reviewed": false,
+   "confidence": 1.0,
+   "segments": [
+    "整式",
+    "运算"
+   ]
+  },
+  {
+   "id": "NA-J-04",
+   "name": "因式分解",
+   "stage": "J",
+   "grade": "8",
+   "domain": "NA",
+   "coverage": "full",
+   "nodes": [
+    "j:m1-01-03-factorization"
+   ],
+   "reviewed": false,
+   "confidence": 1.0,
+   "segments": [
+    "因式分解"
+   ]
+  },
+  {
+   "id": "NA-J-05",
+   "name": "分式",
+   "stage": "J",
+   "grade": "8",
+   "domain": "NA",
+   "coverage": "full",
+   "nodes": [
+    "j:m1-01-04-algebraic-fractions",
+    "j:m1-02-05-fractional-equation"
+   ],
+   "reviewed": false,
+   "confidence": 1.0,
+   "segments": [
+    "分式"
+   ]
+  },
+  {
+   "id": "NA-J-06",
+   "name": "二次根式",
+   "stage": "J",
+   "grade": "8",
+   "domain": "NA",
+   "coverage": "full",
+   "nodes": [
+    "j:m1-01-05-quadratic-radicals"
+   ],
+   "reviewed": false,
+   "confidence": 0.667,
+   "segments": [
+    "二次根式"
+   ]
+  },
+  {
+   "id": "NA-J-07",
+   "name": "一元一次方程与方程组",
+   "stage": "J",
+   "grade": "7",
+   "domain": "NA",
+   "coverage": "none",
+   "nodes": [],
+   "candidate": [
+    "j:m1-02-02-linear-system"
+   ],
+   "reviewed": false,
+   "confidence": 0.593,
+   "segments": [
+    "一元一次方程",
+    "方程组"
+   ],
+   "note": "待人工确认：标题命中 1/2 个片段（候选仅作起点）"
+  },
+  {
+   "id": "NA-J-08",
+   "name": "分式方程",
+   "stage": "J",
+   "grade": "8",
+   "domain": "NA",
+   "coverage": "full",
+   "nodes": [
+    "j:m1-02-05-fractional-equation"
+   ],
+   "reviewed": false,
+   "confidence": 1.0,
+   "segments": [
+    "分式方程"
+   ]
+  },
+  {
+   "id": "NA-J-09",
+   "name": "一元二次方程",
+   "stage": "J",
+   "grade": "9",
+   "domain": "NA",
+   "coverage": "full",
+   "nodes": [
+    "j:m1-03-06-quadratic-function-equation",
+    "j:m1-02-03-quadratic-equation"
+   ],
+   "reviewed": false,
+   "confidence": 1.0,
+   "segments": [
+    "一元二次方程"
+   ]
+  },
+  {
+   "id": "NA-J-10",
+   "name": "不等式与不等式组",
+   "stage": "J",
+   "grade": "7",
+   "domain": "NA",
+   "coverage": "none",
+   "nodes": [],
+   "candidate": [
+    "j:m1-02-06-inequality"
+   ],
+   "reviewed": false,
+   "confidence": 0.905,
+   "segments": [
+    "不等式",
+    "不等式组"
+   ],
+   "note": "待人工确认：标题命中 1/2 个片段（候选仅作起点）"
+  },
+  {
+   "id": "NA-J-11",
+   "name": "一次函数",
+   "stage": "J",
+   "grade": "8",
+   "domain": "NA",
+   "coverage": "full",
+   "nodes": [
+    "j:m1-03-02-linear-function",
+    "j:m1-03-03-linear-function-applications"
+   ],
+   "reviewed": false,
+   "confidence": 1.0,
+   "segments": [
+    "一次函数"
+   ]
+  },
+  {
+   "id": "NA-J-12",
+   "name": "二次函数与反比例函数",
+   "stage": "J",
+   "grade": "9",
+   "domain": "NA",
+   "coverage": "none",
+   "nodes": [],
+   "candidate": [
+    "j:m1-03-04-inverse-proportion"
+   ],
+   "reviewed": false,
+   "confidence": 0.556,
+   "segments": [
+    "二次函数",
+    "反比例函数"
+   ],
+   "note": "待人工确认：标题命中 1/2 个片段（候选仅作起点）"
+  },
+  {
+   "id": "NA-S-01",
+   "name": "集合与常用逻辑用语",
+   "stage": "S",
+   "grade": "10",
+   "domain": "NA",
+   "coverage": "none",
+   "nodes": [],
+   "candidate": [
+    "s:hs-04"
+   ],
+   "reviewed": false,
+   "confidence": 0.5,
+   "segments": [
+    "集合",
+    "常用逻辑用语"
+   ],
+   "note": "待人工确认：标题命中 1/2 个片段（候选仅作起点）"
+  },
+  {
+   "id": "NA-S-02",
+   "name": "函数概念与性质",
+   "stage": "S",
+   "grade": "10",
+   "domain": "NA",
+   "coverage": "full",
+   "nodes": [
+    "s:hs-06",
+    "s:hs-08",
+    "s:hs-09"
+   ],
+   "reviewed": false,
+   "confidence": 1.0,
+   "segments": [
+    "函数"
+   ]
+  },
+  {
+   "id": "NA-S-03",
+   "name": "指数函数与对数函数",
+   "stage": "S",
+   "grade": "10",
+   "domain": "NA",
+   "coverage": "none",
+   "nodes": [],
+   "candidate": [
+    "s:hs-11"
+   ],
+   "reviewed": false,
+   "confidence": 0.875,
+   "segments": [
+    "指数函数",
+    "对数函数"
+   ],
+   "note": "待人工确认：标题命中 1/2 个片段（候选仅作起点）"
+  },
+  {
+   "id": "NA-S-04",
+   "name": "三角函数",
+   "stage": "S",
+   "grade": "10",
+   "domain": "NA",
+   "coverage": "full",
+   "nodes": [
+    "s:hs-14",
+    "s:hs-15"
+   ],
+   "reviewed": false,
+   "confidence": 1.0,
+   "segments": [
+    "三角函数"
+   ]
+  },
+  {
+   "id": "NA-S-05",
+   "name": "数列",
+   "stage": "S",
+   "grade": "11",
+   "domain": "NA",
+   "coverage": "full",
+   "nodes": [
+    "s:hs-28",
+    "s:hs-29"
+   ],
+   "reviewed": false,
+   "confidence": 1.0,
+   "segments": [
+    "数列"
+   ]
+  },
+  {
+   "id": "NA-S-06",
+   "name": "导数及其应用",
+   "stage": "S",
+   "grade": "11",
+   "domain": "NA",
+   "coverage": "full",
+   "nodes": [
+    "s:hs-31"
+   ],
+   "reviewed": false,
+   "confidence": 0.833,
+   "segments": [
+    "导数",
+    "应用"
+   ]
+  },
+  {
+   "id": "NA-S-07",
+   "name": "复数",
+   "stage": "S",
+   "grade": "10",
+   "domain": "NA",
+   "coverage": "full",
+   "nodes": [
+    "s:hs-21"
+   ],
+   "reviewed": false,
+   "confidence": 1.0,
+   "segments": [
+    "复数"
+   ]
+  },
+  {
+   "id": "SP-E-01",
+   "name": "数据收集与整理",
+   "stage": "E",
+   "grade": "3-4",
+   "domain": "SP",
+   "coverage": "full",
+   "nodes": [
+    "p:m3-01-01-data-collect-and-table"
+   ],
+   "reviewed": false,
+   "confidence": 0.667,
+   "segments": [
+    "数据收集",
+    "整理"
+   ]
+  },
+  {
+   "id": "SP-E-02",
+   "name": "统计图表阅读",
+   "stage": "E",
+   "grade": "4-6",
+   "domain": "SP",
+   "coverage": "none",
+   "nodes": [],
+   "candidate": [
+    "p:m3-02-01-bar-and-line-chart"
+   ],
+   "reviewed": false,
+   "confidence": 0.333,
+   "segments": [
+    "统计图表阅读"
+   ],
+   "note": "待人工确认：标题命中 0/1 个片段（候选仅作起点）"
+  },
+  {
+   "id": "SP-E-03",
+   "name": "概率初步感知",
+   "stage": "E",
+   "grade": "6",
+   "domain": "SP",
+   "coverage": "none",
+   "nodes": [],
+   "reviewed": false,
+   "confidence": 0.0,
+   "segments": [
+    "概率"
+   ],
+   "note": "图谱无对应篇目（新增内容的机会）"
+  },
+  {
+   "id": "SP-J-01",
+   "name": "数据的收集与分析",
+   "stage": "J",
+   "grade": "7-8",
+   "domain": "SP",
+   "coverage": "full",
+   "nodes": [
+    "j:m3-01-01-data-collection"
+   ],
+   "reviewed": false,
+   "confidence": 0.667,
+   "segments": [
+    "数据收集"
+   ]
+  },
+  {
+   "id": "SP-J-02",
+   "name": "概率初步",
+   "stage": "J",
+   "grade": "9",
+   "domain": "SP",
+   "coverage": "full",
+   "nodes": [
+    "j:m3-02-02-probability-methods",
+    "j:m3-02-03-frequency-estimate",
+    "j:m3-02-01-event-probability"
+   ],
+   "reviewed": false,
+   "confidence": 1.0,
+   "segments": [
+    "概率"
+   ]
+  },
+  {
+   "id": "SP-S-01",
+   "name": "统计基础",
+   "stage": "S",
+   "grade": "10",
+   "domain": "SP",
+   "coverage": "full",
+   "nodes": [
+    "s:hs-25",
+    "s:hs-46"
+   ],
+   "reviewed": false,
+   "confidence": 1.0,
+   "segments": [
+    "统计"
+   ]
+  },
+  {
+   "id": "SP-S-02",
+   "name": "概率古典模型",
+   "stage": "S",
+   "grade": "10",
+   "domain": "SP",
+   "coverage": "none",
+   "nodes": [],
+   "reviewed": false,
+   "confidence": 0.0,
+   "segments": [
+    "概率古典模型"
+   ],
+   "note": "图谱无对应篇目（新增内容的机会）"
+  },
+  {
+   "id": "SP-S-03",
+   "name": "计数原理",
+   "stage": "S",
+   "grade": "11-12",
+   "domain": "SP",
+   "coverage": "full",
+   "nodes": [
+    "s:hs-42"
+   ],
+   "reviewed": false,
+   "confidence": 0.667,
+   "segments": [
+    "计数原理"
+   ]
+  },
+  {
+   "id": "SP-S-04",
+   "name": "随机变量及其分布",
+   "stage": "S",
+   "grade": "11-12",
+   "domain": "SP",
+   "coverage": "full",
+   "nodes": [
+    "s:hs-44"
+   ],
+   "reviewed": false,
+   "confidence": 0.667,
+   "segments": [
+    "随机变量",
+    "分布"
+   ]
+  },
+  {
+   "id": "SP-S-05",
+   "name": "成对数据统计分析",
+   "stage": "S",
+   "grade": "11-12",
+   "domain": "SP",
+   "coverage": "full",
+   "nodes": [
+    "s:hs-46"
+   ],
+   "reviewed": false,
+   "confidence": 0.667,
+   "segments": [
+    "成对数据统计分析"
+   ]
+  }
+ ]
+}

@@ -12,7 +12,7 @@
 
 [![Version](https://img.shields.io/badge/version-2.1-2563eb?style=flat-square)](SKILL.md)
 [![License](https://img.shields.io/badge/license-MIT-22c55e?style=flat-square)](LICENSE)
-[![Tests](https://img.shields.io/badge/tests-67%20passing-16a34a?style=flat-square)](scripts/tests/)
+[![Tests](https://img.shields.io/badge/tests-91%20passing-16a34a?style=flat-square)](scripts/tests/)
 [![Coverage](https://img.shields.io/badge/coverage-K12%20小初高-f97316?style=flat-square)](references/grade-quick-ref.md)
 [![WorkBuddy](https://img.shields.io/badge/platform-WorkBuddy%20Skill-8b5cf6?style=flat-square)](https://www.codebuddy.cn)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -129,7 +129,7 @@ Skill 会在 WorkBuddy 对话中**自动识别触发词并加载**，无需手�
 
 - **19 条硬约束**：if-then 规则，覆盖算理、追问、情绪、双输出、原题呈现、家长友好降级等
 - **13 项自检清单**：输出前逐项打勾，4 项强制阻塞
-- **pytest 回归套件**：67 用例全绿，覆盖全部 5 个验证工具
+- **pytest 回归套件**：91 用例全绿，覆盖全部 5 个验证工具 + 图谱切片 24 项
 - **eval 活体测试**：20 题 × 4 维评分，月度量化
 
 ---
@@ -186,7 +186,7 @@ Skill 会在 WorkBuddy 对话中**自动识别触发词并加载**，无需手�
 | **知识库** | `references/`（37 个文件，扁平结构） | 方法论文档、K12 知识体系、案例库、错题模板 |
 | **验证工具链** | `scripts/`（6 个文件） | LaTeX 检查、答案验证、偏离检测、结构校验 |
 | **共享兼容层** | `scripts/_compat.py` | Windows GBK 终端 UTF-8 适配 |
-| **测试套件** | `scripts/tests/`（7 个文件） | pytest 67 用例回归 + 集成冒烟 |
+| **测试套件** | `scripts/tests/`（7 个文件） | pytest 91 用例回归 + 集成冒烟 |
 | **活体测试** | `evals/eval-set.md` | 20 题 × 4 维评分，月度量化 |
 | **测试用例** | `test-prompts.json` | 结构化测试 prompt 集 |
 
@@ -212,7 +212,7 @@ k12-math-tutor/
 │   ├── diff-case.py                           # 方法论偏离对比
 │   ├── extract-equation.py                    # 算理考点识别
 │   ├── validate-structure.py                  # Skill 结构完整性校验
-│   └── tests/                                 # pytest 回归套件（67 用例）
+│   └── tests/                                 # pytest 回归套件（91 用例）
 │       ├── conftest.py
 │       ├── test_smoke.py
 │       ├── test_check_latex.py
@@ -320,7 +320,7 @@ python scripts/extract-equation.py --image ./exam.png
 ```bash
 pip install pytest
 pytest scripts/tests -q
-# 预期：67 passed
+# 预期：91 passed
 ```
 
 ---
@@ -358,7 +358,7 @@ pytest scripts/tests -q
 <details>
 <summary><b>答案准确吗？</b></summary>
 <p>
-内置答案可逆验证（将答案代回原题验证），加 67 个 pytest 回归用例。但如果发现错误，请提交 issue 触发飞轮修复——这是 Skill 越用越准的设计机制。
+内置答案可逆验证（将答案代回原题验证），加 91 个 pytest 回归用例。但如果发现错误，请提交 issue 触发飞轮修复——这是 Skill 越用越准的设计机制。
 </p>
 </details>
 
@@ -402,7 +402,7 @@ python scripts/validate-structure.py --dir .
 pytest scripts/tests -q
 ```
 
-确保 67 用例全绿后再提交。
+确保 91 用例全绿后再提交。
 
 ### 约束新增规范
 

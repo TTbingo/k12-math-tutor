@@ -404,9 +404,14 @@ tags: ["K12", "数学", "辅导", "家长指南", "苏格拉底追问", "积极�
 | `references/latex-whitelist.json` | **LaTeX 白名单配置**（check-latex 数据源：markdown 转义白名单 + 文档白名单） |
 | `references/diff-case-keywords.json` | **方法论/六合一/情绪关键词表**（diff-case 数据源，按命中种数统计） |
 | `scripts/_compat.py` | **共享兼容层**（统一 Windows 编码样板 setup_console()，X1 抽自 4 脚本头部复制段） |
-| `scripts/tests/` | **pytest 回归套件**（67 用例：已修问题通过态回归 + 集成冒烟 + B4 校验加固 3 项；发布前 `pytest scripts/tests -q` 须全绿） |
+| `scripts/query-atlas.py` | **图谱切片查询**（辅导现场读图谱的唯一入口，**不要整份读快照**）：`--node` / `--term` / `--search`，输出 ≤700 字「当前篇 + 前后站 + 本学段术语口径 + 深链」；内容多时确定性裁剪，永不因超长报错；`--check` 校验快照与映射版本，`--sync` 拉取新契约 |
+| `scripts/atlas-map-draft.py` | **87 技能→篇目映射初稿**（半自动：标题全命中的直接给 `nodes`，其余只给 `candidate` 待人工确认；`reviewed:true` 的条目重跑时不覆盖） |
+| `references/atlas-graph.snapshot.json` | **图谱离线快照**（atlas 导出契约，216 节点/187 桥/205 术语/435 公式，含 `defnBy` 学段分义；辅导不联网） |
+| `references/atlas-map.json` | **技能↔篇目映射**（结构化，`--check` 校验 0 断链；`atlas-map.md` 是只读视图） |
+| `scripts/tests/` | **pytest 回归套件**（91 用例：已修问题通过态回归 + 集成冒烟 + B4 校验加固 3 项 + 图谱切片 24 项；发布前 `pytest scripts/tests -q` 须全绿） |
 
-> **Scripts 使用**：`python scripts/check-latex.py --dir .` / `python scripts/extract-equation.py --text "题目"` / `python scripts/diff-case.py file1 file2` / `python scripts/verify-answer.py --equation "x-3=5" --answer "x=8"`
+> **Scripts 使用**：`python scripts/check-latex.py --dir .` / `python scripts/extract-equation.py --text "题目"` / `python scripts/diff-case.py file1 file2` / `python scripts/verify-answer.py --equation "x-3=5" --answer "x=8"` / `python scripts/query-atlas.py --node j:m2-02-05-pythagoras` / `python scripts/query-atlas.py --term 对称性`
+> **图谱用法（重要）**：讲任何知识点前，先 `query-atlas.py --node <id>` 或 `--search <关键词>` 取一片，**禁止直接读 `references/atlas-graph.snapshot.json`**（400 KB，会把上下文和推理一起冲垮）。切片里的「前站/后站/本学段术语口径」就是知识脉络的现成素材；`[深链]` 用于把学生送回原文。`--stage p|j|s` 可在跨学段复习时改取口径。
 > **路径说明**：以上均为**相对本 skill 目录**的写法。从其他工作目录调用时，必须换成绝对路径 `python <skill目录>/scripts/xxx.py`，否则会报 file not found（2026-11-05 实测：子会话因相对路径误判"脚本不可用"而跳过答案验证）。
 > **回归测试**：发布前须 `pytest scripts/tests -q` 全绿。WorkBuddy 环境用 venv：`/c/Users/tangp/.workbuddy/binaries/python/envs/default/Scripts/python -m pytest scripts/tests -q`；其他环境用 `python -m pytest scripts/tests -q`。
 
